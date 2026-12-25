@@ -204,3 +204,35 @@ figcaption {
     font-weight: bold;
     font-size: 0.8rem;
 }
+
+#left-drawer,
+#right-drawer {
+    top: 15px;
+    height: 230px;
+}
+
+figure img {
+    height: 80px;
+}
+
+figure p {
+    margin: 4px 0 0;
+    font-size: 0.75rem;
+}
+
+main.paper {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin: 30px auto;
+    padding: 40px;
+    background: #fffdf8;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.paper img {
+    display: block;
+    max-width: 100%;
+    margin: 16px auto;
+}
