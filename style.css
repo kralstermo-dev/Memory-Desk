@@ -236,3 +236,8 @@ main.paper {
     max-width: 100%;
     margin: 16px auto;
 }
+
+span.redacted {
+    color: black;
+    background-color: black;
+}
